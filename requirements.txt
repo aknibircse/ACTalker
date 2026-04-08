@@ -1,5 +1,5 @@
 # Core Deep Learning Frameworks (CUDA 11.8 Compatible)
-torch==2.0.1+cu118
+torch==2.8.0
 torchvision==0.15.2+cu118
 torchaudio==2.0.2+cu118
 
@@ -9,7 +9,7 @@ triton==2.0.0
 
 # Diffusion Models
 diffusers==0.29.2
-transformers==4.40.2
+transformers==5.0.0rc3
 accelerate==0.20.3
 
 # HuggingFace Ecosystem
@@ -53,7 +53,7 @@ regex!=2019.12.17
 
 # HTTP Requests
 requests>=2.28.0
-urllib3<1.27,>=1.21.1
+urllib3>=1.21.1,<2.7
 charset-normalizer<3,>=2
 idna<4,>=2.5
 certifi>=2017.4.17
